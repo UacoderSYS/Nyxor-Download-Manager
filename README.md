@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/UacoderSYS/Nyxor-Download-Manager/releases/latest"><img alt="Latest release v2.2.1.3" src="https://img.shields.io/badge/Release-v2.2.1.3-2563EB?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/UacoderSYS/Nyxor-Download-Manager/releases/latest"><img alt="Latest release v2.2.1.4" src="https://img.shields.io/badge/Release-v2.2.1.4-2563EB?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
   <a href="#get-started"><img alt="Windows 10 and 11 64-bit" src="https://img.shields.io/badge/Windows-10%20%26%2011%20x64-1E293B?style=for-the-badge"></a>
   <a href="#architecture"><img alt=".NET Framework 4.8.1 and Rust" src="https://img.shields.io/badge/Core-.NET%204.8.1%20%2B%20Rust-0F172A?style=for-the-badge&amp;logo=rust&amp;logoColor=white"></a>
   <a href="https://nyxorlabs.com"><img alt="Official Website" src="https://img.shields.io/badge/Website-nyxorlabs.com-0D9488?style=for-the-badge"></a>
@@ -32,7 +32,7 @@
 <p align="center">
   <sub>
     Live preview of Nyxor Download Manager ·
-    <a href="https://github.com/UacoderSYS/Nyxor-Download-Manager/releases/latest">Download v2.2.1.3 (11.48 MB)</a> ·
+    <a href="https://github.com/UacoderSYS/Nyxor-Download-Manager/releases/latest">Download v2.2.1.4 (11.29 MB)</a> ·
     <a href="https://www.youtube.com/@nyxorlabs">Watch full 1080p60 showcase on YouTube</a>
   </sub>
 </p>
@@ -50,7 +50,7 @@ If a connection drops halfway through a large transfer, Nyxor tracks every byte 
 | **Rust Download Core (`nyxor_core.dll`)** | Adaptive multi-segment HTTP/HTTPS engine (up to 128 parallel streams), range validation, expired link renewal, and crash-safe disk merging. |
 | **Media Grabber &amp; Live DVR** | Video and audio downloads up to 8K 60fps with subtitle, dubbed audio, and track selection, plus stabilized HLS/DASH/FLV live recording. |
 | **BitTorrent &amp; Magnet Client** | Native `.torrent` and `magnet:?` support with pre-download file selection, SHA-1/v2 piece verification, and sequential playback mode. |
-| **Browser Extension (`v2.2.1.20`)** | Redesigned frosted-glass Manifest V3 companion for Chrome &amp; Edge with faster media capture and strictly local IPC. |
+| **Browser Extension (`v2.2.1.21`)** | Redesigned frosted-glass Manifest V3 companion for Chrome &amp; Edge with faster media capture and strictly local IPC. |
 | **Nyxor Warp** | Share finished downloads over local Wi-Fi (QR + PIN), remote tunnel, or cloud with a responsive mobile and desktop UI. |
 | **Nyxor Media Studio** | Integrated preview, frame/keyframe trimming with undo, GPU-accelerated conversion across 10 formats, MP3 Studio, and EBU R128 loudness normalization. |
 | **Site Grabber** | Crawls web pages into a categorized file tree (video, audio, images, archives, documents) for batch queuing. |
@@ -114,7 +114,7 @@ Open `.torrent` files or `magnet:?` links natively without installing a separate
 
 <a name="browser-extension"></a>
 
-## Browser Extension (`v2.2.1.20`)
+## Browser Extension (`v2.2.1.21`)
 
 The redesigned frosted-glass **Nyxor Browser Integration** extension for **Google Chrome** and **Microsoft Edge** captures direct file downloads and displays a compact floating control over supported web media.
 
@@ -162,12 +162,12 @@ The redesigned frosted-glass **Nyxor Browser Integration** extension for **Googl
 
 **Trial &amp; License:** Includes a full-featured **14-day free trial** (no credit card required), followed by a one-time **$15 USD lifetime license** via [nyxorlabs.com/checkout](https://nyxorlabs.com/checkout).
 
-### Release Checksums &amp; Verification (`v2.2.1.3`)
+### Release Checksums &amp; Verification (`v2.2.1.4`)
 
 | File | Size | SHA-256 | VirusTotal |
 | :--- | :--- | :--- | :--- |
-| `NyxorDM.exe` *(Installer)* | 11.48 MB | `8483cf69c305d597d9fd1d62555e00b3a98cce77d2b88d2c1334294c85aa11a7` | [Report](https://www.virustotal.com/gui/file/8483cf69c305d597d9fd1d62555e00b3a98cce77d2b88d2c1334294c85aa11a7) |
-| `NXR.exe` *(Core Binary)* | 6.37 MB | `bcbd5456929202d0fd1b17cc15c0efab479d94bcca20b6da506b3db8f47533ed` | [Report](https://www.virustotal.com/gui/file/bcbd5456929202d0fd1b17cc15c0efab479d94bcca20b6da506b3db8f47533ed) |
+| `NyxorDM.exe` *(Installer)* | 11.29 MB | `65f211294e5194bc665dc3a515a74f25e9a6fbd2ee5f598347260f988bca32b6` | [Report](https://www.virustotal.com/gui/file/65f211294e5194bc665dc3a515a74f25e9a6fbd2ee5f598347260f988bca32b6) |
+| `NXR.exe` *(Core Binary)* | 5.79 MB | `ce70b3a4c1b06a95485931c969f64a7746663938bd24ab12b21cbb92e57ff4a9` | [Report](https://www.virustotal.com/gui/file/ce70b3a4c1b06a95485931c969f64a7746663938bd24ab12b21cbb92e57ff4a9) |
 
 <details>
 <summary>Verify your download with PowerShell</summary>
